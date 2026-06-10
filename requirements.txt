@@ -1,0 +1,10 @@
+# AndroidCam — dependencias
+# pip install -r requirements.txt
+
+# Obligatorias
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Opcional: para activar la cámara virtual (requiere OBS Studio instalado)
+# pyvirtualcam>=0.11.0
